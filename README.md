@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MERN CRUD App
 
 A simple blog-post CRUD application built with MongoDB, Express, React, and Node.js. The React frontend lets you view, create, and edit posts; the Express API provides create, read, update, and delete operations.
@@ -84,3 +85,6 @@ The API expects and returns JSON. Successful responses include the post or posts
 - `npm run build` — Create a production build in `dist/`.
 - `npm run preview` — Preview the production build locally.
 - `npm run lint` — Run ESLint.
+=======
+# mern-crud-app
+>>>>>>> 2c1acfc209dbdb4dcfcfde4988d032a4a070ad8d
